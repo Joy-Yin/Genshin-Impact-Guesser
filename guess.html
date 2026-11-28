@@ -1,0 +1,2008 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+  <!-- Basic -->
+  <meta charset="utf-8" />
+  <!-- Mobile Metas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <!-- Site Metas -->
+  <meta name="keywords" content="" />
+  <meta name="description" content="" />
+  <meta name="author" content="" />
+  <link rel="shortcut icon" href="images/paimon.png" type="">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_drop_down,arrow_drop_up,keyboard_arrow_up" />
+
+  <title>Genshin Impact Guesser - Guess</title>
+
+  <!-- bootstrap core css -->
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+
+  <!--owl slider stylesheet -->
+  <link rel="stylesheet" type="text/css"
+    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <!-- nice select  -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-select.min.css"
+    integrity="sha512-CruCP+TD3yXzlvvijET8wV5WxxEh5H8P4cmz0RFbKK6FlZ2sYl3AEsKlLPHbniXKSrDdFewhbmBK5skbdsASbQ=="
+    crossorigin="anonymous" />
+  <!-- font awesome style -->
+  <link href="css/font-awesome.min.css" rel="stylesheet" />
+
+  <!-- Custom styles for this template -->
+  <link href="css/style.css" rel="stylesheet" />
+  <!-- responsive style -->
+  <link href="css/responsive.css" rel="stylesheet" />
+
+</head>
+
+<body class="sub_page">
+
+  <button id="backToTop" title="回到頂端">
+    <span class="material-symbols-outlined">keyboard_arrow_up</span>
+  </button>
+
+  <div class="hero_area">
+    <div class="bg-box">
+      <img src="images/char-bg.png" alt="">
+    </div>
+    <!-- header section strats -->
+    <header class="header_section">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg custom_nav-container ">
+          <a class="navbar-brand" href="index.html">
+            <span>
+              Genshin Impact Guesser
+            </span>
+          </a>
+
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class=""> </span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav  mx-auto ">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="charcter.html">Character</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item active">
+                <a class="nav-link" href="guess.html">Guess <span class="sr-only">(current)</span></a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <!-- end header section -->
+  </div>
+
+  <!-- guess section -->
+  <div class="guess_section">
+    <h2>猜測結果</h2>
+    <!-- 2. 5x5 網格:data-row-index 標記排數 -->
+    <div class="grid-wrapper" id="grid-section">
+      <div class="row row-cols-6 g-1 g-md-3 mb-2" data-row-index="1">
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+      </div>
+      <div class="row row-cols-6 g-1 g-md-3 mb-2" data-row-index="2">
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+      </div>
+      <div class="row row-cols-6 g-1 g-md-3 mb-2" data-row-index="3">
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+      </div>
+      <div class="row row-cols-6 g-1 g-md-3 mb-2" data-row-index="4">
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+      </div>
+      <div class="row row-cols-6 g-1 g-md-3 mb-2" data-row-index="5">
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="grid-cell">
+            <div class="front"></div>
+            <div class="back"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- end guess section -->
+
+  <!-- food section -->
+
+  <section class="food_section layout_padding" style="padding-top: 0;">
+    <div class="container">
+      <!-- 遊戲結束時的結果提示區與按鈕(預設隱藏) -->
+      <div id="game-result-area" class="text-center mb-3 d-none">
+        <!-- 顯示訊息 -->
+        <div id="result-message" class="alert d-inline-block fw-bold mb-2" role="alert"></div>
+        <br>
+        <button class="btn btn-warning fw-bold" id="reset-grid-btn">再玩一次</button>
+      </div>
+      <!-- <div class="btn-box">
+        <button class="btn btn-secondary btn-sm" id="reset-grid-btn">清空所有格子</button>
+      </div> -->
+      <div class="heading_container heading_center" style="padding-top: 20px;">
+        <h2>
+          選項
+        </h2>
+      </div>
+
+      <ul class="filters_menu">
+        <li class="active" data-filter="*">All</li>
+        <li data-filter=".anemo">風元素</li>
+        <li data-filter=".geo">岩元素</li>
+        <li data-filter=".electro">雷元素</li>
+        <li data-filter=".dendro">草元素</li>
+        <li data-filter=".hydro">水元素</li>
+        <li data-filter=".pyro">火元素</li>
+        <li data-filter=".cryo">冰元素</li>
+        <li class="break"></li>
+        <li data-filter=".Mondstadt">蒙德</li>
+        <li data-filter=".Liyue">璃月</li>
+        <li data-filter=".Inazuma">稻妻</li>
+        <li data-filter=".Sumeru">須彌</li>
+        <li data-filter=".Fontaine">楓丹</li>
+        <li data-filter=".Natlan">納塔</li>
+        <li data-filter=".Nod-Krai">挪德卡萊</li>
+        <li data-filter=".Snezhnaya">至冬</li>
+        <li data-filter=".Other">其他</li>
+        <li class="break"></li>
+        <li data-filter=".sword">單手劍</li>
+        <li data-filter=".claymore">雙手劍</li>
+        <li data-filter=".bow">弓</li>
+        <li data-filter=".catalyst">法器</li>
+        <li data-filter=".polearm">長槍</li>
+      </ul>
+
+      <div class="filters-content">
+        <div class="row grid">
+          <div class="col-sm-6 col-lg-4 all pyro bow Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="安柏" data-element="火"
+              data-weapon="弓" data-region="蒙德" data-version="1.0">
+              <div class="img-box four">
+                <img src="images/Amber_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  安柏
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo sword Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="凱亞" data-element="冰"
+              data-weapon="單手劍" data-region="蒙德" data-version="1.0">
+              <div class="img-box four">
+                <img src="images/Kaeya_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  凱亞
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro catalyst Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="麗莎" data-element="雷"
+              data-weapon="法器" data-region="蒙德" data-version="1.0">
+              <div class="img-box four">
+                <img src="images/Lisa_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  麗莎
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all hydro catalyst Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="芭芭拉" data-element="水"
+              data-weapon="法器" data-region="蒙德" data-version="1.0">
+              <div class="img-box four">
+                <img src="images/Barbara_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  芭芭拉
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro claymore Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="雷澤" data-element="雷"
+              data-weapon="雙手劍" data-region="蒙德" data-version="1.0">
+              <div class="img-box four">
+                <img src="images/Razor_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  雷澤
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all pyro polearm Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="香菱" data-element="火"
+              data-weapon="長槍" data-region="璃月" data-version="1.0">
+              <div class="img-box four">
+                <img src="images/Xiangling_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  香菱
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro claymore Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="北斗" data-element="雷"
+              data-weapon="雙手劍" data-region="璃月" data-version="1.0">
+              <div class="img-box four">
+                <img src="images/Beidou_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  北斗
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all hydro sword Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="行秋" data-element="水"
+              data-weapon="單手劍" data-region="璃月" data-version="1.0">
+              <div class="img-box four">
+                <img src="images/Xingqiu_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  行秋
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all geo catalyst Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="凝光" data-element="岩"
+              data-weapon="法器" data-region="璃月" data-version="1.0">
+              <div class="img-box four">
+                <img src="images/Ningguang_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  凝光
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro bow Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="菲謝爾" data-element="雷"
+              data-weapon="弓" data-region="蒙德" data-version="1.0">
+              <div class="img-box four">
+                <img src="images/Fischl_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  菲謝爾
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all pyro sword Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="班尼特" data-element="火"
+              data-weapon="單手劍" data-region="蒙德" data-version="1.0">
+              <div class="img-box four">
+                <img src="images/Bennett_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  班尼特
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all geo claymore Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="諾艾爾" data-element="岩"
+              data-weapon="雙手劍" data-region="蒙德" data-version="1.0">
+              <div class="img-box four">
+                <img src="images/Noelle_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  諾艾爾
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo claymore Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="重雲" data-element="冰"
+              data-weapon="雙手劍" data-region="璃月" data-version="1.0">
+              <div class="img-box four">
+                <img src="images/Chongyun_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  重雲
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all anemo catalyst Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="砂糖" data-element="風"
+              data-weapon="法器" data-region="蒙德" data-version="1.0">
+              <div class="img-box four">
+                <img src="images/Sucrose_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  砂糖
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all anemo sword Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="琴" data-element="風"
+              data-weapon="單手劍" data-region="蒙德" data-version="1.0">
+              <div class="img-box five">
+                <img src="images/Jean_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  琴
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all pyro claymore Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="迪盧克" data-element="火"
+              data-weapon="雙手劍" data-region="蒙德" data-version="1.0">
+              <div class="img-box five">
+                <img src="images/Diluc_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  迪盧克
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo sword Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="七七" data-element="冰"
+              data-weapon="單手劍" data-region="璃月" data-version="1.0">
+              <div class="img-box five">
+                <img src="images/Qiqi_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  七七
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all hydro catalyst Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="莫娜" data-element="水"
+              data-weapon="法器" data-region="蒙德" data-version="1.0">
+              <div class="img-box five">
+                <img src="images/Mona_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  莫娜
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all anemo bow Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="溫迪" data-element="風"
+              data-weapon="弓" data-region="蒙德" data-version="1.0">
+              <div class="img-box five">
+                <img src="images/Venti_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  溫迪
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all pyro catalyst Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="可莉" data-element="火"
+              data-weapon="法器" data-region="蒙德" data-version="1.0">
+              <div class="img-box five">
+                <img src="images/Klee_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  可莉
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo bow Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="迪奧娜" data-element="冰"
+              data-weapon="弓" data-region="蒙德" data-version="1.1">
+              <div class="img-box four">
+                <img src="images/Diona_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  迪奧娜
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all hydro bow Snezhnaya">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="達達利亞" data-element="水"
+              data-weapon="弓" data-region="至冬" data-version="1.1">
+              <div class="img-box five">
+                <img src="images/Tartaglia_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  達達利亞
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all pyro claymore Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="辛焱" data-element="火"
+              data-weapon="雙手劍" data-region="璃月" data-version="1.1">
+              <div class="img-box four">
+                <img src="images/Xinyan_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  辛焱
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all geo polearm Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="鍾離" data-element="岩"
+              data-weapon="長槍" data-region="璃月" data-version="1.1">
+              <div class="img-box five">
+                <img src="images/Zhongli_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  鍾離
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all geo sword Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="阿貝多" data-element="岩"
+              data-weapon="單手劍" data-region="蒙德" data-version="1.2">
+              <div class="img-box five">
+                <img src="images/Albedo_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  阿貝多
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo bow Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="甘雨" data-element="冰"
+              data-weapon="弓" data-region="璃月" data-version="1.2">
+              <div class="img-box five">
+                <img src="images/Ganyu_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  甘雨
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all anemo polearm Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="魈" data-element="風"
+              data-weapon="長槍" data-region="璃月" data-version="1.3">
+              <div class="img-box five">
+                <img src="images/Xiao_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  魈
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro sword Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="刻晴" data-element="雷"
+              data-weapon="單手劍" data-region="璃月" data-version="1.3">
+              <div class="img-box five">
+                <img src="images/Keqing_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  刻晴
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all pyro polearm Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="胡桃" data-element="火"
+              data-weapon="長槍" data-region="璃月" data-version="1.3">
+              <div class="img-box five">
+                <img src="images/HuTao_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  胡桃
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo polearm Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="羅莎莉亞" data-element="冰"
+              data-weapon="長槍" data-region="蒙德" data-version="1.4">
+              <div class="img-box four">
+                <img src="images/Rosaria_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  羅莎莉亞
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all pyro catalyst Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="煙緋" data-element="火"
+              data-weapon="法器" data-region="璃月" data-version="1.5">
+              <div class="img-box four">
+                <img src="images/Yanfei_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  煙緋
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo claymore Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="優菈" data-element="冰"
+              data-weapon="雙手劍" data-region="蒙德" data-version="1.5">
+              <div class="img-box five">
+                <img src="images/Eula_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  優菈
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all anemo sword Inazuma">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="楓原萬葉" data-element="風"
+              data-weapon="單手劍" data-region="稻妻" data-version="1.6">
+              <div class="img-box five">
+                <img src="images/Kazuha_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  楓原萬葉
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo sword Inazuma">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="神里綾華" data-element="冰"
+              data-weapon="單手劍" data-region="稻妻" data-version="2.0">
+              <div class="img-box five">
+                <img src="images/Ayaka_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  神里綾華
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all anemo claymore Inazuma">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="早柚" data-element="風"
+              data-weapon="雙手劍" data-region="稻妻" data-version="2.0">
+              <div class="img-box four">
+                <img src="images/Sayu_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  早柚
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all pyro bow Inazuma">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="宵宮" data-element="火"
+              data-weapon="弓" data-region="稻妻" data-version="2.0">
+              <div class="img-box five">
+                <img src="images/Yoimiya_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  宵宮
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro bow Inazuma">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="九條裟羅" data-element="雷"
+              data-weapon="弓" data-region="稻妻" data-version="2.1">
+              <div class="img-box four">
+                <img src="images/Sara_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  九條裟羅
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro polearm Inazuma">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="雷電將軍" data-element="雷"
+              data-weapon="長槍" data-region="稻妻" data-version="2.1">
+              <div class="img-box five">
+                <img src="images/Raiden_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  雷電將軍
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all hydro catalyst Inazuma">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="珊瑚宮心海" data-element="水"
+              data-weapon="法器" data-region="稻妻" data-version="2.1">
+              <div class="img-box five">
+                <img src="images/Kokomi_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  珊瑚宮心海
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo bow Other">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="亞蘿伊" data-element="冰"
+              data-weapon="弓" data-region="其他" data-version="2.1">
+              <div class="img-box">
+                <img src="images/Aloy.png" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  亞蘿伊
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all pyro polearm Inazuma">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="托馬" data-element="火"
+              data-weapon="長槍" data-region="稻妻" data-version="2.2">
+              <div class="img-box four">
+                <img src="images/Thoma_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  托馬
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all geo bow Inazuma">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="五郎" data-element="岩"
+              data-weapon="弓" data-region="稻妻" data-version="2.3">
+              <div class="img-box four">
+                <img src="images/Gorou_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  五郎
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all geo claymore Inazuma">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="荒瀧一斗" data-element="岩"
+              data-weapon="雙手劍" data-region="稻妻" data-version="2.3">
+              <div class="img-box five">
+                <img src="images/Itto_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  荒瀧一斗
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all geo polearm Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="雲堇" data-element="岩"
+              data-weapon="長槍" data-region="璃月" data-version="2.4">
+              <div class="img-box four">
+                <img src="images/YunJin_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  雲堇
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo polearm Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="申鶴" data-element="冰"
+              data-weapon="長槍" data-region="璃月" data-version="2.4">
+              <div class="img-box five">
+                <img src="images/Shenhe_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  申鶴
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro catalyst Inazuma">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="八重神子" data-element="雷"
+              data-weapon="法器" data-region="稻妻" data-version="2.5">
+              <div class="img-box five">
+                <img src="images/YaeMiko_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  八重神子
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all hydro sword Inazuma">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="神里綾人" data-element="水"
+              data-weapon="單手劍" data-region="稻妻" data-version="2.6">
+              <div class="img-box five">
+                <img src="images/Ayato_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  神里綾人
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all hydro bow Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="夜蘭" data-element="水"
+              data-weapon="弓" data-region="璃月" data-version="2.7">
+              <div class="img-box five">
+                <img src="images/Yelan_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  夜蘭
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro sword Inazuma">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="久岐忍" data-element="雷"
+              data-weapon="單手劍" data-region="稻妻" data-version="2.7">
+              <div class="img-box four">
+                <img src="images/Shinobu_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  久岐忍
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all anemo catalyst Inazuma">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="鹿野院平藏" data-element="風"
+              data-weapon="法器" data-region="稻妻" data-version="2.8">
+              <div class="img-box four">
+                <img src="images/Heizou_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  鹿野院平藏
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all dendro bow Sumeru">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="柯萊" data-element="草"
+              data-weapon="弓" data-region="須彌" data-version="3.0">
+              <div class="img-box four">
+                <img src="images/Collei.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  柯萊
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all dendro bow Sumeru">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="提納里" data-element="草"
+              data-weapon="弓" data-region="須彌" data-version="3.0">
+              <div class="img-box five">
+                <img src="images/Tighnari.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  提納里
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro claymore Sumeru">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="多莉" data-element="雷"
+              data-weapon="雙手劍" data-region="須彌" data-version="3.0">
+              <div class="img-box four">
+                <img src="images/Dori.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  多莉
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro polearm Sumeru">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="賽諾" data-element="雷"
+              data-weapon="長槍" data-region="須彌" data-version="3.1">
+              <div class="img-box five">
+                <img src="images/Cyno.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  賽諾
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all hydro polearm Sumeru">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="坎蒂絲" data-element="水"
+              data-weapon="長槍" data-region="須彌" data-version="3.1">
+              <div class="img-box four">
+                <img src="images/Candace.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  坎蒂絲
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all hydro sword Sumeru">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="妮露" data-element="水"
+              data-weapon="單手劍" data-region="須彌" data-version="3.1">
+              <div class="img-box five">
+                <img src="images/Nilou.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  妮露
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all dendro catalyst Sumeru">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="納西妲" data-element="草"
+              data-weapon="法器" data-region="須彌" data-version="3.2">
+              <div class="img-box five">
+                <img src="images/Nahida_icon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  納西妲
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo sword Sumeru">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="萊伊拉" data-element="冰"
+              data-weapon="單手劍" data-region="須彌" data-version="3.2">
+              <div class="img-box four">
+                <img src="images/Layla.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  萊伊拉
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all anemo bow Sumeru">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="琺露珊" data-element="風"
+              data-weapon="弓" data-region="須彌" data-version="3.3">
+              <div class="img-box four">
+                <img src="images/Faruzan.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  琺露珊
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all anemo catalyst Sumeru">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="流浪者" data-element="風"
+              data-weapon="法器" data-region="須彌" data-version="3.3">
+              <div class="img-box five">
+                <img src="images/Wanderer.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  流浪者
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all dendro polearm Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="瑤瑤" data-element="草"
+              data-weapon="長槍" data-region="璃月" data-version="3.4">
+              <div class="img-box four">
+                <img src="images/Yaoyao.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  瑤瑤
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all dendro sword Sumeru">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="艾爾海森" data-element="草"
+              data-weapon="單手劍" data-region="須彌" data-version="3.4">
+              <div class="img-box five">
+                <img src="images/Alhaitham.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  艾爾海森
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all pyro claymore Sumeru">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="迪希雅" data-element="火"
+              data-weapon="雙手劍" data-region="須彌" data-version="3.5">
+              <div class="img-box five">
+                <img src="images/Dehya.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  迪希雅
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo polearm Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="米卡" data-element="冰"
+              data-weapon="長槍" data-region="蒙德" data-version="3.5">
+              <div class="img-box four">
+                <img src="images/Mika.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  米卡
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all dendro claymore Sumeru">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="卡維" data-element="草"
+              data-weapon="雙手劍" data-region="須彌" data-version="3.6">
+              <div class="img-box four">
+                <img src="images/Kaveh.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  卡維
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all dendro catalyst Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="白朮" data-element="草"
+              data-weapon="法器" data-region="璃月" data-version="3.6">
+              <div class="img-box five">
+                <img src="images/Baizhu.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  白朮
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all dendro sword Inazuma">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="綺良良" data-element="草"
+              data-weapon="單手劍" data-region="稻妻" data-version="3.7">
+              <div class="img-box four">
+                <img src="images/Kirara.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  綺良良
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all anemo sword Fontaine">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="琳妮特" data-element="風"
+              data-weapon="單手劍" data-region="楓丹" data-version="4.0">
+              <div class="img-box four">
+                <img src="images/Lynette.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  琳妮特
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all pyro bow Fontaine">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="林尼" data-element="火"
+              data-weapon="弓" data-region="楓丹" data-version="4.0">
+              <div class="img-box five">
+                <img src="images/Lyney.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  林尼
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo claymore Fontaine">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="菲米尼" data-element="冰"
+              data-weapon="雙手劍" data-region="楓丹" data-version="4.0">
+              <div class="img-box four">
+                <img src="images/Freminet.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  菲米尼
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all hydro catalyst Fontaine">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="那維萊特" data-element="水"
+              data-weapon="法器" data-region="楓丹" data-version="4.1">
+              <div class="img-box five">
+                <img src="images/Neuvillette.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  那維萊特
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo catalyst Fontaine">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="萊歐斯利" data-element="冰"
+              data-weapon="法器" data-region="楓丹" data-version="4.1">
+              <div class="img-box five">
+                <img src="images/Wriothesley.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  萊歐斯利
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo catalyst Fontaine">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="夏洛蒂" data-element="冰"
+              data-weapon="法器" data-region="楓丹" data-version="4.2">
+              <div class="img-box four">
+                <img src="images/Charlotte.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  夏洛蒂
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all hydro sword Fontaine">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="芙寧娜" data-element="水"
+              data-weapon="單手劍" data-region="楓丹" data-version="4.2">
+              <div class="img-box five">
+                <img src="images/Furina.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  芙寧娜
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all geo claymore Fontaine">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="娜維婭" data-element="岩"
+              data-weapon="雙手劍" data-region="楓丹" data-version="4.3">
+              <div class="img-box five">
+                <img src="images/Navia.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  娜維婭
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all pyro polearm Fontaine">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="夏沃蕾" data-element="火"
+              data-weapon="長槍" data-region="楓丹" data-version="4.3">
+              <div class="img-box four">
+                <img src="images/Chevreuse.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  夏沃蕾
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all anemo catalyst Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="閒雲" data-element="風"
+              data-weapon="法器" data-region="璃月" data-version="4.4">
+              <div class="img-box five">
+                <img src="images/Xianyun.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  閒雲
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all pyro claymore Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="嘉明" data-element="火"
+              data-weapon="雙手劍" data-region="璃月" data-version="4.4">
+              <div class="img-box four">
+                <img src="images/Gaming.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  嘉明
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all geo sword Inazuma">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="千織" data-element="岩"
+              data-weapon="單手劍" data-region="稻妻" data-version="4.5">
+              <div class="img-box five">
+                <img src="images/Chiori.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  千織
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all pyro polearm Snezhnaya">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="阿蕾奇諾" data-element="火"
+              data-weapon="長槍" data-region="至冬" data-version="4.6">
+              <div class="img-box five">
+                <img src="images/Arlecchino.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  阿蕾奇諾
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro sword Fontaine">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="克洛琳德" data-element="雷"
+              data-weapon="單手劍" data-region="楓丹" data-version="4.7">
+              <div class="img-box five">
+                <img src="images/Clorinde.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  克洛琳德
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro bow Sumeru">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="賽索斯" data-element="雷"
+              data-weapon="弓" data-region="須彌" data-version="4.7">
+              <div class="img-box four">
+                <img src="images/Sethos.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  賽索斯
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all hydro bow Fontaine">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="希格雯" data-element="水"
+              data-weapon="弓" data-region="楓丹" data-version="4.7">
+              <div class="img-box five">
+                <img src="images/Sigewinne.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  希格雯
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all dendro polearm Fontaine">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="艾梅莉埃" data-element="草"
+              data-weapon="長槍" data-region="楓丹" data-version="4.8">
+              <div class="img-box five">
+                <img src="images/Emilie.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  艾梅莉埃
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all geo polearm Natlan">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="卡齊娜" data-element="岩"
+              data-weapon="長槍" data-region="納塔" data-version="5.0">
+              <div class="img-box four">
+                <img src="images/Kachina.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  卡齊娜
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all hydro catalyst Natlan">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="瑪拉妮" data-element="水"
+              data-weapon="法器" data-region="納塔" data-version="5.0">
+              <div class="img-box five">
+                <img src="images/Mualani.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  瑪拉妮
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all dendro claymore Natlan">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="基尼奇" data-element="草"
+              data-weapon="雙手劍" data-region="納塔" data-version="5.0">
+              <div class="img-box five">
+                <img src="images/Kinich.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  基尼奇
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all geo sword Natlan">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="希諾寧" data-element="岩"
+              data-weapon="單手劍" data-region="納塔" data-version="5.1">
+              <div class="img-box five">
+                <img src="images/Xilonen.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  希諾寧
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro bow Natlan">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="歐洛倫" data-element="雷"
+              data-weapon="弓" data-region="納塔" data-version="5.2">
+              <div class="img-box four">
+                <img src="images/Ororon.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  歐洛倫
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all anemo bow Natlan">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="恰斯卡" data-element="風"
+              data-weapon="弓" data-region="納塔" data-version="5.2">
+              <div class="img-box five">
+                <img src="images/Chasca.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  恰斯卡
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all pyro claymore Natlan">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="瑪薇卡" data-element="火"
+              data-weapon="雙手劍" data-region="納塔" data-version="5.3">
+              <div class="img-box five">
+                <img src="images/Mavika.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  瑪薇卡
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo catalyst Natlan">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="茜特菈莉" data-element="冰"
+              data-weapon="法器" data-region="納塔" data-version="5.3">
+              <div class="img-box five">
+                <img src="images/Citlali.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  茜特菈莉
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all anemo catalyst Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="藍硯" data-element="風"
+              data-weapon="法器" data-region="璃月" data-version="5.3">
+              <div class="img-box four">
+                <img src="images/LanYan.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  藍硯
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all anemo catalyst Inazuma">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="夢見月瑞希" data-element="風"
+              data-weapon="法器" data-region="稻妻" data-version="5.4">
+              <div class="img-box five">
+                <img src="images/Mizuki.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  夢見月瑞希
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro polearm Natlan">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="伊安珊" data-element="雷"
+              data-weapon="長槍" data-region="納塔" data-version="5.5">
+              <div class="img-box four">
+                <img src="images/Iansan.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  伊安珊
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro catalyst Natlan">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="瓦雷莎" data-element="雷"
+              data-weapon="法器" data-region="納塔" data-version="5.5">
+              <div class="img-box five">
+                <img src="images/Varesa.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  瓦雷莎
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all anemo catalyst Natlan">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="伊法" data-element="風"
+              data-weapon="法器" data-region="納塔" data-version="5.6">
+              <div class="img-box four">
+                <img src="images/Ifa.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  伊法
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo polearm Fontaine">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="愛可菲" data-element="冰"
+              data-weapon="長槍" data-region="楓丹" data-version="5.6">
+              <div class="img-box five">
+                <img src="images/Escoffier.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  愛可菲
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all hydro sword Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="塔利雅" data-element="水"
+              data-weapon="單手劍" data-region="蒙德" data-version="5.7">
+              <div class="img-box four">
+                <img src="images/Dahlia.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  塔利雅
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo sword Other">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="絲柯克" data-element="冰"
+              data-weapon="單手劍" data-region="其他" data-version="5.7">
+              <div class="img-box five">
+                <img src="images/Skirk.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  絲柯克
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro polearm Nod-Krai">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="伊涅芙" data-element="雷"
+              data-weapon="長槍" data-region="挪德卡萊" data-version="5.8">
+              <div class="img-box five">
+                <img src="images/Ineffa.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  伊涅芙
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all dendro catalyst Nod-Krai">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="菈烏瑪" data-element="草"
+              data-weapon="法器" data-region="挪德卡萊" data-version="6.0">
+              <div class="img-box five">
+                <img src="images/Lauma.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  菈烏瑪
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all hydro claymore Nod-Krai">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="愛諾" data-element="水"
+              data-weapon="雙手劍" data-region="挪德卡萊" data-version="6.0">
+              <div class="img-box four">
+                <img src="images/Aino.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  愛諾
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro polearm Nod-Krai">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="菲林斯" data-element="雷"
+              data-weapon="長槍" data-region="挪德卡萊" data-version="6.0">
+              <div class="img-box five">
+                <img src="images/Flins.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  菲林斯
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all dendro catalyst Nod-Krai">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="奈芙爾" data-element="草"
+              data-weapon="法器" data-region="挪德卡萊" data-version="6.1">
+              <div class="img-box five">
+                <img src="images/Nefer.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  奈芙爾
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all anemo bow Nod-Krai">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="雅珂達" data-element="風"
+              data-weapon="弓" data-region="挪德卡萊" data-version="6.2">
+              <div class="img-box four">
+                <img src="images/Jahoda.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  雅珂達
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all pyro sword Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="杜林" data-element="火"
+              data-weapon="單手劍" data-region="蒙德" data-version="6.2">
+              <div class="img-box five">
+                <img src="images/Durin.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  杜林
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all hydro catalyst Nod-Krai">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="哥倫比婭" data-element="水"
+              data-weapon="法器" data-region="挪德卡萊" data-version="6.3">
+              <div class="img-box five">
+                <img src="images/Columbina.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  哥倫比婭
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all geo polearm Nod-Krai">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="葉洛亞" data-element="岩"
+              data-weapon="長槍" data-region="挪德卡萊" data-version="6.3">
+              <div class="img-box four">
+                <img src="images/Illuga.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  葉洛亞
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all geo sword Liyue">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="茲白" data-element="岩"
+              data-weapon="單手劍" data-region="璃月" data-version="6.3">
+              <div class="img-box five">
+                <img src="images/Zibai.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  茲白
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all anemo claymore Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="法爾伽" data-element="風"
+              data-weapon="雙手劍" data-region="蒙德" data-version="6.4">
+              <div class="img-box five">
+                <img src="images/Varka.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  法爾伽
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all geo bow Nod-Krai">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="莉奈婭" data-element="岩"
+              data-weapon="弓" data-region="挪德卡萊" data-version="6.5">
+              <div class="img-box five">
+                <img src="images/Linnea.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  莉奈婭
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all anemo catalyst Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="布倫妮" data-element="風"
+              data-weapon="法器" data-region="蒙德" data-version="6.6">
+              <div class="img-box four">
+                <img src="images/Prune.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  布倫妮
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all pyro catalyst Other">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="尼可" data-element="火"
+              data-weapon="法器" data-region="其他" data-version="6.6">
+              <div class="img-box five">
+                <img src="images/Nicole.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  尼可
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo polearm Mondstadt">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="洛恩" data-element="冰"
+              data-weapon="長槍" data-region="蒙德" data-version="6.6">
+              <div class="img-box five">
+                <img src="images/Lohen.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  洛恩
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo claymore Snezhnaya">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="桑多涅" data-element="冰"
+              data-weapon="雙手劍" data-region="至冬" data-version="6.7">
+              <div class="img-box five">
+                <img src="images/Sandrone.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  桑多涅
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro polearm Snezhnaya">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="阿羅夏" data-element="雷"
+              data-weapon="長槍" data-region="至冬" data-version="7.0">
+              <div class="img-box four">
+                <img src="images/Alyosha.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  阿羅夏
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo sword Snezhnaya">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="奧黛塔" data-element="冰"
+              data-weapon="單手劍" data-region="至冬" data-version="7.0">
+              <div class="img-box five">
+                <img src="images/Odette.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  奧黛塔
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all anemo sword Snezhnaya">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="薇斯納" data-element="風"
+              data-weapon="單手劍" data-region="至冬" data-version="7.1">
+              <div class="img-box five">
+                <img src="images/Vesna.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  薇斯納
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all hydro catalyst Snezhnaya">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="沃雅妮莎" data-element="水"
+              data-weapon="法器" data-region="至冬" data-version="7.1">
+              <div class="img-box five">
+                <img src="images/Vodyanitsa.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  沃雅妮莎
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro sword Snezhnaya">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★" data-name="瓦列里" data-element="雷"
+              data-weapon="單手劍" data-region="至冬" data-version="7.2">
+              <div class="img-box four">
+                <img src="images/Valeriy.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  瓦列里
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro catalyst Snezhnaya">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="米提亞" data-element="雷"
+              data-weapon="法器" data-region="至冬" data-version="7.2">
+              <div class="img-box five">
+                <img src="images/Mitya.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  米提亞
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all cryo bow Snezhnaya">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="安娜絲塔夏" data-element="冰"
+              data-weapon="" data-region="至冬" data-version="7.3">
+              <div class="img-box five">
+                <img src="images/Anastasya.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  安娜絲塔夏
+                </h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-4 all electro  Snezhnaya">
+            <div class="box character-item" style="cursor: pointer;" data-star="★★★★★" data-name="達妮卡" data-element="雷"
+              data-weapon="" data-region="至冬" data-version="7.3">
+              <div class="img-box five">
+                <img src="images/Danica.webp" alt="">
+              </div>
+              <div class="detail-box">
+                <h5>
+                  達妮卡
+                </h5>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- end food section -->
+
+  <!-- footer section -->
+  <footer class="footer_section">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 footer-col">
+          <div class="footer_detail">
+            <a href="" class="footer-logo">
+              Genshin Impact Guesser
+            </a>
+            <p>
+              如有任何問題歡迎透過下面的連結聯繫
+            </p>
+            <div class="footer_social">
+              <a href="https://github.com/Joy-Yin">
+                <i class="fa fa-github" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-info">
+        <p>
+          &copy; <span id="displayYear"></span><a href="index.html"> Genshin Impact Guesser</a> All Rights Reserved.
+          <br><br>
+          &copy; Template By <a href="https://html.design/">Free Html Templates</a>
+          , Distributed By <a href="https://themewagon.com/" target="_blank">ThemeWagon</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+  <!-- footer section -->
+
+  <!-- jQery -->
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <!-- popper js -->
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous">
+    </script>
+  <!-- bootstrap js -->
+  <script src="js/bootstrap.js"></script>
+  <!-- owl slider -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js">
+  </script>
+  <!-- isotope js -->
+  <script src="https://unpkg.com/isotope-layout@3.0.4/dist/isotope.pkgd.min.js"></script>
+  <!-- nice select -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"></script>
+  <!-- jQuery Flip -->
+  <script src="https://cdn.rawgit.com/nnattawat/flip/master/dist/jquery.flip.min.js"></script>
+  <!-- custom js -->
+  <script src="js/custom.js"></script>
+
+</body>
+
+</html>
