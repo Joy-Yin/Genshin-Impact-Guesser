@@ -1,7 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Open+Sans:wght@400;600;700&display=swap");
 @font-face {
   font-family: 'Hanyi';
-  src: url('../fonts/HanyiSentyTang.ttf') format('truetype');
+  src: url('../fonts/HanyiSentyTang.woff2') format('woff2');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
